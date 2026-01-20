@@ -19,7 +19,7 @@ categories, and satisfaction scores.
 ## Tech Stack
 - Python
 - Pandas, NumPy
-- Scikit-learn
+- Scikit-learnhttps://search.brave.com/?mtm_source=brave-browser&mtm_medium=brave-ntp&mtm_campaign=brave-search&mtm_content=cb9b39ae-f75d-4b40-ada8-42462d67f722
 - Matplotlib, Seaborn
 
 ## Result
